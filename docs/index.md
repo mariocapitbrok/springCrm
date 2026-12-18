@@ -12,3 +12,7 @@ List of contents:
   - Open API
     - [Open API Deals](architecture/openapi/deals.yaml)
 - [Operations Guide (Ops)](ops.md)
+- Journal
+  - [Session Logs](journal/logs/README.md)
+  - Prompts
+    - [CRM documentation set](journal/prompts/crm_docs_set_generation.md)
