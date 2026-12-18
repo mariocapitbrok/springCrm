@@ -12,7 +12,7 @@ We need a clear, durable architecture for a portfolio‑grade CRM API that:
 - Keeps the **core domain** independent from frameworks.
 - Is **fast to develop** as a single deployable unit today.
 - Allows **straightforward extraction** of services later if scale/teams require it.
-- Aligns with our chosen stack: **Java 17**, **Spring Boot**, **Gradle**, **PostgreSQL**, **Spring Data JPA (Hibernate)**, **MapStruct**, **Flyway**, **Spring Security + JWT**, **springdoc‑openapi**, **Testcontainers**, **Micrometer/Actuator**, **Resilience4j** (Lombok optional; prefer Java records when appropriate).
+- Aligns with our chosen stack: **Java 27**, **Spring Boot**, **Gradle**, **PostgreSQL**, **Spring Data JPA (Hibernate)**, **MapStruct**, **Flyway**, **Spring Security + JWT**, **springdoc‑openapi**, **Testcontainers**, **Micrometer/Actuator**, **Resilience4j** (Lombok optional; prefer Java records when appropriate).
 
 A conventional layered monolith risks framework coupling and unclear boundaries; microservices from day one adds premature complexity. We need strong internal boundaries without distributed systems overhead.
 
@@ -119,7 +119,7 @@ Mitigations: MapStruct for mapping; templates for ports/DTOs; periodic architect
 
 ## Implementation Notes
 - Start with bounded contexts: **sales**, **activities**, **shared**.  
-- MVP focus: `sales` with `/api/deals` list/create (OpenAPI stub first).  
+- MVP focus: `sales` with `/api/v1/deals` list/create (OpenAPI stub first).  
 - Keep a **single Gradle module** initially; enforce boundaries by package and reviews. Optionally add **ArchUnit** tests later.
 - Use **records** where suitable (DTOs/VOs). Lombok optional.
 - Apply **Index Policy**: public docs in `/docs`, sensitive notes in `/docs/private`.
@@ -136,7 +136,7 @@ Mitigations: MapStruct for mapping; templates for ports/DTOs; periodic architect
 
 ## References
 - `docs/architecture/architecture.md`  
-- `docs/architecture/api_guidelines.md` (to add Problem+JSON details)  
+- `docs/architecture/api_guidelines.md` (Problem+JSON contract in §5)  
 - `docs/ops.md` (observability, deployment)  
 - `docs/architecture/openapi/openapi.json` (exported via CI)
 

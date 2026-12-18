@@ -20,10 +20,12 @@ This is the actionable checklist to bootstrap the CRM REST API following our **D
 ---
 
 ## 2) Docs Scaffolding
-- 🔲 Create `/docs/index.md` (public portal)
-- 🔲 Create `/docs/private/index.md`
-- 🔲 Add `getting-started.md`, `architecture/architecture.md`, `ops.md`, `architecture/api_guidelines.md`
-- 🔲 Add `/docs/architecture/adrs/README.md` and start ADR-0001 (architecture choice)
+- ✅ Create `/docs/index.md` (public portal)
+- 🔲 Create `/docs/private/index.md` (git-ignored, local only)
+- ✅ Add `architecture/architecture.md`, `ops.md`, `architecture/api_guidelines.md`
+- 🔲 Add `getting-started.md`
+- 🔲 Add `/docs/architecture/adrs/README.md` (ADR index + template)
+- ✅ Start ADR-0001 (architecture choice)
 
 ---
 
@@ -99,8 +101,8 @@ This is the actionable checklist to bootstrap the CRM REST API following our **D
 ---
 
 ## 13) First Feature End-to-End
-- 🔲 POST `/api/deals` → 201 Created + `Location`
-- 🔲 GET `/api/deals` (pagination, filtering by stage/title)
+- 🔲 POST `/api/v1/deals` → 201 Created + `Location`
+- 🔲 GET `/api/v1/deals` (pagination, filtering by stage/title)
 - 🔲 Advance deal stage use case with invariant checks
 - 🔲 E2E test proves create → query → advance works on Postgres
 

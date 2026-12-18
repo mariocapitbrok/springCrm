@@ -85,7 +85,7 @@ This document defines runtime operations, observability, deployment, and CI/CD p
 - `make test` → unit + slice + E2E.
 - `make run` → start app locally.
 - `make compose:up` → launch Postgres + app in Docker Compose.
-- Troubleshooting documented in `getting-started.md`.
+- Troubleshooting will be documented in `getting-started.md` (planned; see kickoff checklist §2 and §14).
 
 ---
 

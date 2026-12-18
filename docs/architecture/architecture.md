@@ -4,7 +4,7 @@
 > Visibility: **Public** (`/docs/architecture/architecture.md`)
 
 ## 1. Overview
-This document describes the architecture of the CRM modular monolith built with **Java 17**, **Spring Boot**, and **PostgreSQL**. It follows **DDD + Clean Architecture** with a **modular monolith** package structure so components can later be extracted into services.
+This document describes the architecture of the CRM modular monolith built with **Java 27**, **Spring Boot**, and **PostgreSQL**. It follows **DDD + Clean Architecture** with a **modular monolith** package structure so components can later be extracted into services.
 
 ### Goals
 - Keep the **domain/application core** independent from frameworks.
@@ -111,7 +111,7 @@ flowchart TD
 - **shared**: pagination, Problem+JSON, IDs, money, time.
 
 ## 13. ADRs
-- ADR‑0001 — *Adopt DDD + Clean Architecture (Modular Monolith)* (planned).  
+- [ADR‑0001 — *Adopt DDD + Clean Architecture (Modular Monolith)*](adrs/adr_0001_adopt_ddd_clean_architecture.md) (accepted).  
 - ADR‑0002 — *JWT strategy (stateless, expiration, refresh?)* (planned).  
 - ADR‑0003 — *Mapping strategy (MapStruct default)* (planned).
 

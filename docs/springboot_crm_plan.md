@@ -44,7 +44,7 @@ Build a production-ready **CRM REST API** using Java + Spring Boot, focusing on 
 - **MapStruct** (DTO mapping)
 - **springdoc-openapi**
 - **Testcontainers**, JUnit 5, Mockito
-- **Gradle**, Java 17+
+- **Gradle**, Java 27
 
 ---
 
@@ -83,7 +83,7 @@ Build a production-ready **CRM REST API** using Java + Spring Boot, focusing on 
 
 ## ✅ Definition of Done (per endpoint)
 - DTO + validation, service, repository.
-- Correct HTTP codes (200, 201, 204, 400, 401, 403, 404, 409).
+- Correct HTTP codes (200, 201, 204, 400, 401, 403, 404, 409, 422).
 - Unit + slice tests (≥1 happy, ≥2 error paths).
 - OpenAPI documented.
 - Pagination performance validated.
@@ -104,7 +104,7 @@ Build a production-ready **CRM REST API** using Java + Spring Boot, focusing on 
 # Init via Spring Initializr
 curl https://start.spring.io/starter.zip \
   -d dependencies=web,security,data-jpa,validation,postgresql,flyway,actuator \
-  -d language=java -d type=gradle-project -d javaVersion=17 \
+  -d language=java -d type=gradle-project -d javaVersion=27 \
   -d name=crm-api -o crm-api.zip && unzip crm-api.zip -d crm-api
 
 cd crm-api

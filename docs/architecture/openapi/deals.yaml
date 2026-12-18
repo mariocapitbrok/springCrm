@@ -1,22 +1,19 @@
 openapi: 3.1.0
-title: CRM Deals API (Stub)
-summary: Minimal stub for /api/deals endpoints used by the Sales context
-version: 0.1.0
 
 info:
   title: CRM Deals API (Stub)
   version: 0.1.0
-  summary: Minimal stub for /api/deals endpoints used by the Sales context
+  summary: Minimal stub for /api/v1/deals endpoints used by the Sales context
   description: |
     This is a starter OpenAPI spec for the **Sales** context, covering the
-    `/api/deals` collection. It is intentionally minimal and will be expanded
+    `/api/v1/deals` collection. It is intentionally minimal and will be expanded
     as the implementation evolves. Errors use **RFC-7807 Problem+JSON**.
 servers:
   - url: http://localhost:8080
     description: Local dev server
 
 paths:
-  /api/deals:
+  /api/v1/deals:
     get:
       operationId: listDeals
       tags: [Deals]
@@ -71,8 +68,8 @@ paths:
           description: Deal created
           headers:
             Location:
-              description: Absolute URL of the created resource
-              schema: { type: string, format: uri }
+              description: URL of the created resource (e.g., `/api/v1/deals/{id}`)
+              schema: { type: string, format: uri-reference }
           content:
             application/json:
               schema:
@@ -122,11 +119,11 @@ components:
       type: object
       description: RFC-7807 Problem Details object
       properties:
-        type: { type: string, format: uri, nullable: true }
+        type: { type: [string, 'null'], format: uri }
         title: { type: string }
         status: { type: integer }
-        detail: { type: string, nullable: true }
-        instance: { type: string, format: uri, nullable: true }
+        detail: { type: [string, 'null'] }
+        instance: { type: [string, 'null'], format: uri-reference }
         errors:
           description: Optional field validation details
           type: array
@@ -162,8 +159,8 @@ components:
         amount: { $ref: '#/components/schemas/Money' }
         stage: { $ref: '#/components/schemas/DealStage' }
         ownerId: { type: string, description: User ID of owner }
-        companyId: { type: string, nullable: true }
-        contactId: { type: string, nullable: true }
+        companyId: { type: [string, 'null'] }
+        contactId: { type: [string, 'null'] }
         createdAt: { type: string, format: date-time }
         updatedAt: { type: string, format: date-time }
       required: [id, title, amount, stage, ownerId, createdAt, updatedAt]
@@ -175,8 +172,8 @@ components:
         amount: { $ref: '#/components/schemas/Money' }
         stage: { $ref: '#/components/schemas/DealStage' }
         ownerId: { type: string }
-        companyId: { type: string, nullable: true }
-        contactId: { type: string, nullable: true }
+        companyId: { type: [string, 'null'] }
+        contactId: { type: [string, 'null'] }
       required: [title, amount, ownerId]
 
     PageMetadata:
@@ -201,4 +198,3 @@ components:
 tags:
   - name: Deals
     description: Sales deals lifecycle
-
