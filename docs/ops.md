@@ -34,7 +34,7 @@ This document defines runtime operations, observability, deployment, and CI/CD p
 2. **Slice tests**: `@WebMvcTest`, `@DataJpaTest`, `@JsonTest`.
 3. **E2E tests**: `@SpringBootTest` with Testcontainers (Postgres).
 4. **Static analysis**: Spotless, Checkstyle, OWASP Dependency-Check.
-5. **Export OpenAPI**: call `/v3/api-docs`, save to `docs/openapi/openapi.json`.
+5. **Export OpenAPI**: call `/v3/api-docs`, save to `docs/architecture/openapi/openapi.json`.
 6. **Build Docker image**: multi-stage Dockerfile.
 7. **Publish image**: GHCR or Docker Hub; tags = `vX.Y.Z` + Git SHA.
 

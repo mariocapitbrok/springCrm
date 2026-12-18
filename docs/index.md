@@ -4,9 +4,11 @@ List of contents:
 
 - [Sprinboot CRM plan](springboot_crm_plan.md)
 - [CRM Kickoff Checklist](crm_kickoff_checklist.md)
-- Decisions
-  - [Decisions ADR-0001: Adopt DDD + Clean Architecture (Modular Monolith)](./decisions/adr_0001_adopt_ddd_clean_architecture.md)
-- Open API
-  - [Open API Deals](./openapi/deals.yaml)
-- [API Guidelines](api_guidelines.md)
+- Architecture
+  - [CRM Architecture](architecture/architecture.md)
+  - [API Guidelines](architecture/api_guidelines.md)
+  - Decisions
+    - [Decisions ADR-0001: Adopt DDD + Clean Architecture (Modular Monolith)](architecture/adrs/adr_0001_adopt_ddd_clean_architecture.md)
+  - Open API
+    - [Open API Deals](architecture/openapi/deals.yaml)
 - [Operations Guide (Ops)](ops.md)

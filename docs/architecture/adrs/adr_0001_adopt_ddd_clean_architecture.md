@@ -3,7 +3,7 @@
 **Status:** Accepted  
 **Date:** 2025-08-26  
 **Decision Owners:** Architecture & Docs Thread  
-**Visibility:** Public (`/docs/decisions/ADR-0001-adopt-ddd-clean-architecture.md`)
+**Visibility:** Public (`/docs/architecture/adrs/adr_0001_adopt_ddd_clean_architecture.md`)
 
 ---
 
@@ -81,7 +81,7 @@ com.example.crm
 
 ### 7) API & Docs
 - RESTful controllers; auto‑generate OpenAPI via **springdoc‑openapi**.  
-- CI exports spec to `docs/openapi/openapi.json` and links from `docs/index.md`.
+- CI exports spec to `docs/architecture/openapi/openapi.json` and links from `docs/index.md`.
 
 ### 8) Testing
 - **Slice tests** (`@WebMvcTest`, `@DataJpaTest`, `@JsonTest`) for speed.  
@@ -127,16 +127,16 @@ Mitigations: MapStruct for mapping; templates for ports/DTOs; periodic architect
 ---
 
 ## Acceptance Criteria
-- `docs/architecture.md` present and aligned with this ADR.  
+- `docs/architecture/architecture.md` present and aligned with this ADR.  
 - Package blueprint exists in codebase skeleton.  
-- First OpenAPI stub under `docs/openapi/` linked from `docs/index.md`.  
+- First OpenAPI stub under `docs/architecture/openapi/` linked from `docs/index.md`.  
 - RFC‑7807 error contract defined in API guidelines.
 
 ---
 
 ## References
-- `docs/architecture.md`  
-- `docs/api-guidelines.md` (to add Problem+JSON details)  
+- `docs/architecture/architecture.md`  
+- `docs/architecture/api_guidelines.md` (to add Problem+JSON details)  
 - `docs/ops.md` (observability, deployment)  
-- `docs/openapi/openapi.json` (exported via CI)
+- `docs/architecture/openapi/openapi.json` (exported via CI)
 

@@ -22,8 +22,8 @@ This is the actionable checklist to bootstrap the CRM REST API following our **D
 ## 2) Docs Scaffolding
 - 🔲 Create `/docs/index.md` (public portal)
 - 🔲 Create `/docs/private/index.md`
-- 🔲 Add `getting-started.md`, `architecture.md`, `ops.md`, `api-guidelines.md`
-- 🔲 Add `/docs/decisions/README.md` and start ADR-0001 (architecture choice)
+- 🔲 Add `getting-started.md`, `architecture/architecture.md`, `ops.md`, `architecture/api_guidelines.md`
+- 🔲 Add `/docs/architecture/adrs/README.md` and start ADR-0001 (architecture choice)
 
 ---
 
@@ -72,7 +72,7 @@ This is the actionable checklist to bootstrap the CRM REST API following our **D
 ## 9) OpenAPI / springdoc
 - 🔲 Add springdoc; Swagger UI available at `/swagger-ui.html`
 - 🔲 Annotate controller methods with examples
-- 🔲 CI step to export `/v3/api-docs` → `docs/openapi/openapi.json`
+- 🔲 CI step to export `/v3/api-docs` → `docs/architecture/openapi/openapi.json`
 
 ---
 

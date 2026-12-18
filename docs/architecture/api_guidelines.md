@@ -1,7 +1,7 @@
 # API Guidelines
 
 > Status: **Draft**  
-> Visibility: **Public** (`/docs/api-guidelines.md`)
+> Visibility: **Public** (`/docs/architecture/api_guidelines.md`)
 
 These guidelines define the REST conventions for the CRM backend. They apply to all bounded contexts and adapters.
 

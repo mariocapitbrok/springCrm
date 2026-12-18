@@ -1,7 +1,7 @@
 # CRM Architecture
 
 > Status: **Draft**  
-> Visibility: **Public** (`/docs/architecture.md`)
+> Visibility: **Public** (`/docs/architecture/architecture.md`)
 
 ## 1. Overview
 This document describes the architecture of the CRM modular monolith built with **Java 17**, **Spring Boot**, and **PostgreSQL**. It follows **DDD + Clean Architecture** with a **modular monolith** package structure so components can later be extracted into services.
@@ -93,7 +93,7 @@ flowchart TD
 
 ## 9. API & Documentation
 - RESTful APIs; **springdoc‑openapi** auto‑generates Swagger UI & JSON.  
-- Export OpenAPI JSON to `docs/openapi/openapi.json` via CI.
+- Export OpenAPI JSON to `docs/architecture/openapi/openapi.json` via CI.
 
 ## 10. Testing Strategy
 - **Slice tests**: `@WebMvcTest`, `@DataJpaTest`, `@JsonTest`.  
