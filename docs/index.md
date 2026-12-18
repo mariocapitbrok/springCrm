@@ -12,6 +12,7 @@ List of contents:
   - Open API
     - [Open API Deals](architecture/openapi/deals.yaml)
 - [Operations Guide (Ops)](ops.md)
+- [AI Assistant Guide](../ai/README.md)
 - Journal
   - [Session Logs](journal/logs/README.md)
   - Prompts
