@@ -5,7 +5,7 @@ This is the actionable checklist to bootstrap the CRM REST API following our **D
 ---
 
 ## 0) Prereqs
-- 🔲 Install **Java 17**, **Gradle**, **Docker** & **Docker Compose**
+- 🔲 Install **Java 27**, **Gradle**, **Docker** & **Docker Compose**
 - 🔲 Ensure **PostgreSQL** images pull correctly (`docker pull postgres:16`)
 - 🔲 VS Code extensions (Java, Lombok if used), Git configured
 
