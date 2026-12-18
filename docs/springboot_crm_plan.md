@@ -1,5 +1,8 @@
 # RESTful CRM API with Java + Spring Boot
 
+> Status: **Draft**  
+> Visibility: **Public** (`/docs/springboot_crm_plan.md`)
+
 ## 🎯 Goal
 Build a production-ready **CRM REST API** using Java + Spring Boot, focusing on speed, maintainability, and clean architecture.
 

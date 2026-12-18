@@ -1,5 +1,8 @@
 # CRM Project Kickoff Checklist
 
+> Status: **Draft**  
+> Visibility: **Public** (`/docs/crm_kickoff_checklist.md`)
+
 This is the actionable checklist to bootstrap the CRM REST API following our **DDD + Clean Architecture** modular monolith.
 
 ---
