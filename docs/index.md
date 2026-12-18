@@ -15,4 +15,5 @@ List of contents:
 - Journal
   - [Session Logs](journal/logs/README.md)
   - Prompts
-    - [CRM documentation set](journal/prompts/crm_docs_set_generation.md)
+    - [CRM documentation set](journal/prompts/2026-12-18_crm_docs_set_generation.md)
+    - [AI assistant directory](journal/prompts/2026-12-18_ai_directory_generation.md)

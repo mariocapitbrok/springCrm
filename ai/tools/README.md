@@ -21,7 +21,7 @@ Scans `docs/` (except `docs/private/`) and `ai/`.
 |---|---|---|
 | Links | ERROR | Relative Markdown links that do not resolve (code blocks and `ai/templates/` are ignored) |
 | Index reachability | ERROR | A file under `docs/` that cannot be reached by following links from `docs/index.md` |
-| File and folder names | ERROR | Not lowercase `snake_case`, or a timestamp in the name (session logs `YYYY-MM-DD_slug.md` are allowed) |
+| File and folder names | ERROR | Not lowercase `snake_case`, or a timestamp in the name. Exception: files in `docs/journal/logs/` and `docs/journal/prompts/` **must** be `YYYY-MM-DD_slug.md` with a real date |
 | `ai/` registry | ERROR | A file under `ai/` not linked from `ai/README.md` |
 | Capability profiles | ERROR | An agent without a `Capability profile:` line, or naming a profile missing from `ai/models.md` |
 | OpenAPI | ERROR | Not 3.1; invalid root keys; unresolved `$ref`; duplicate `operationId`; 4xx/5xx without `application/problem+json`. Needs PyYAML, otherwise skipped with a warning |

@@ -1,7 +1,7 @@
 # Prompt: CRM documentation set
 
 > Status: **Reconstructed** (inferred from the resulting documents, not the original prompts)  
-> Visibility: **Public** (`/docs/journal/prompts/crm_docs_set_generation.md`)
+> Visibility: **Public** (`/docs/journal/prompts/2026-12-18_crm_docs_set_generation.md`)
 
 ## Purpose
 A single prompt that should regenerate the initial documentation set under `/docs`

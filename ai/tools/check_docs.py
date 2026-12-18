@@ -8,7 +8,8 @@ checks are skipped with a warning. Exit code is 1 when any ERROR is found (or
 any WARN with --strict), otherwise 0.
 
 ERROR  broken relative link, doc not reachable from docs/index.md, ai/ file
-       not registered in ai/README.md, bad file name, invalid OpenAPI,
+       not registered in ai/README.md, bad file name (journal logs and prompts
+       must be YYYY-MM-DD_slug.md, everything else snake_case), invalid OpenAPI,
        agent without a known capability profile
 WARN   missing Status/Visibility header, mixed Java versions, unversioned
        /api/ path, model name outside ai/models.md, OpenAPI check skipped
@@ -17,6 +18,7 @@ import argparse
 import re
 import sys
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 
 DOC_DIRS = ("docs", "ai")
@@ -24,7 +26,8 @@ PRIVATE = "docs/private"
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 SCHEME_RE = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 SNAKE_RE = re.compile(r"^[a-z0-9]+(_[a-z0-9]+)*\.[a-z0-9]+$")
-LOG_RE = re.compile(r"^\d{4}-\d{2}-\d{2}_[a-z0-9]+(_[a-z0-9]+)*\.md$")
+DATED_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_[a-z0-9]+(_[a-z0-9]+)*\.md$")
+JOURNAL_DIRS = ("docs/journal/logs/", "docs/journal/prompts/")
 TIMESTAMP_RE = re.compile(r"^\d{8,}")
 MODEL_RE = re.compile(
     r"\b(gpt-?[\d.]+\w*|claude-[\w.-]+|gemini[- ]?[\d.]+\w*|llama[- ]?\d\w*|"
@@ -134,7 +137,16 @@ def check_names(root, files, rep):
     for f in files:
         r = rel(root, f)
         name = f.name
-        if name in ("README.md", "index.md") or (r.startswith("docs/journal/logs/") and LOG_RE.match(name)):
+        if name in ("README.md", "index.md"):
+            continue
+        if r.startswith(JOURNAL_DIRS):
+            m = DATED_RE.match(name)
+            try:
+                if not m:
+                    raise ValueError
+                date.fromisoformat(m.group(1))
+            except ValueError:
+                rep.error(r, "journal files (logs, prompts) must be named YYYY-MM-DD_slug.md with a valid date")
             continue
         if TIMESTAMP_RE.match(name):
             rep.error(r, "timestamp in file name")

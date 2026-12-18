@@ -48,8 +48,8 @@ Details live in the linked documents. These are the ones assistants break first.
 - Unit tests for domain and application. Slice tests: `@WebMvcTest`, `@DataJpaTest`, `@JsonTest`. E2E: `@SpringBootTest` with a Postgres Testcontainer (needs Docker). Target about 70% coverage, concentrated on domain rules and core flows.
 
 ## 5. Documentation conventions
-Derived from the existing docs and the [prompt that generated them](../docs/journal/prompts/crm_docs_set_generation.md).
-- File names are lowercase `snake_case`, with **no timestamps**. Exceptions: `README.md`, and session logs named `YYYY-MM-DD_slug.md`. ADRs are `adr_NNNN_slug.md`.
+Derived from the existing docs and the [prompt that generated them](../docs/journal/prompts/2026-12-18_crm_docs_set_generation.md).
+- File names are lowercase `snake_case`, with **no timestamps**. Exceptions: `README.md`, and the journal: session logs and prompt records are named `YYYY-MM-DD_slug.md` (the date is the writing date). ADRs are `adr_NNNN_slug.md`.
 - Header block under the title: `> Status: **Draft**` and `> Visibility: **Public** (`<path>`)`. ADRs use Status / Date / Decision Owners / Visibility.
 - Numbered sections in architecture, API and ops docs. Diagrams in Mermaid. Concise, bullets and tables, no filler.
 - **Index Policy:** public docs live under `docs/` and are linked from `docs/index.md`. Sensitive or exploratory notes live in `docs/private/` (git-ignored), linked only from `docs/private/index.md`.

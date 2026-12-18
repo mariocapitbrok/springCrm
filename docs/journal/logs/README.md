@@ -9,9 +9,12 @@ know what was done, what was decided and where to pick up next time.
 ## Naming
 `YYYY-MM-DD_<short_slug>.md`, for example `2026-12-18_docs_cleanup.md`.
 
-This is the one place where a date in the filename is intentional: logs are
-chronological, so the date keeps them sorted. If there are two sessions on the
-same day, use different slugs.
+Prompt records under `docs/journal/prompts/` use the same prefix, for example
+`2026-12-18_ai_directory_generation.md`.
+
+These two folders are the only places where a date in the filename is intentional:
+the journal is chronological, so the date keeps entries sorted. If there are two
+sessions (or prompts) on the same day, use different slugs.
 
 ## Template
 

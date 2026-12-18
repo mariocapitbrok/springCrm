@@ -15,7 +15,7 @@ Creating a new document, or moving or renaming an existing one. For edits inside
    - Cross-cutting guides and plans → `docs/`.
    - History → `docs/journal/` (logs and prompts; see [close_session](close_session.md)).
    - Sensitive or exploratory → `docs/private/` (git-ignored), linked only from `docs/private/index.md`. Stop here and skip the index steps.
-2. **Name it.** Lowercase `snake_case`, no timestamps (`api_guidelines.md`). ADRs are `adr_NNNN_slug.md`.
+2. **Name it.** Lowercase `snake_case`, no timestamps (`api_guidelines.md`). ADRs are `adr_NNNN_slug.md`. The one exception is the journal: logs and prompt records take a `YYYY-MM-DD_` prefix (see [close_session](close_session.md)).
 3. **Write it** with the header block under the title:
    ```markdown
    > Status: **Draft**  
